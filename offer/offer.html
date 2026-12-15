@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HCL Offer Letter - Sample</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeeee;
+    font-family: "Times New Roman", serif;
+}
+
+.page {
+    width: 794px;
+    height: 1123px;
+    background: white;
+    margin: 20px auto;
+    padding: 35px 78px;
+    position: relative;
+    box-shadow: 0 0 8px #aaa;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    margin-bottom: 28px;
+}
+
+.logo {
+    width: 190px;
+    padding-left: 80px;
+    color: #0875b9;
+    font-family: Arial, sans-serif;
+    font-size: 31px;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -2px;
+}
+
+.company {
+    width: 245px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.date {
+    font-size: 12px;
+    margin-bottom: 28px;
+}
+
+.details {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.content {
+    font-size: 12px;
+    line-height: 1.35;
+    text-align: justify;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+.closing {
+    text-align: center;
+    margin-top: 38px;
+    font-size: 12px;
+}
+
+.employee {
+    text-align: center;
+    margin-top: 55px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.accept {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.sign {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid black;
+    padding-top: 5px;
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+.footer {
+    position: absolute;
+    bottom: 27px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 30px;
+    background: #0875b9;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .page {
+        margin: 0;
+        box-shadow: none;
+    }
+
+    button {
+        display: none;
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="header">
+
+        <!-- ORIGINAL LOGO STYLE UNCHANGED -->
+        <div class="logo">HCL</div>
+
+        <div class="company">
+            HCL Technologies, Inc.
+        </div>
+
+    </div>
+
+    <div class="date">
+        Date: <span id="date"></span>
+    </div>
+
+    <div class="details">
+        Name: Kavya<br>
+        Address: Chennai, Tamil Nadu
+    </div>
+
+    <div class="content">
+
+        <p>Dear Kavya,</p>
+
+        <p>
+        On behalf of the organization, we are pleased to
+        introduce this sample offer for the position of
+        System Analyst. The position will involve reporting
+        to the designated management team, with duties
+        and responsibilities subject to business requirements.
+        </p>
+
+        <p>
+        Your responsibilities will include supporting the
+        company's activities and business operations,
+        carrying out assigned duties and contributing to
+        the achievement of organizational objectives.
+        </p>
+
+        <p>
+        You may be eligible to participate in the company's
+        discretionary bonus programme, subject to the
+        applicable terms and conditions. Further details
+        would be communicated separately.
+        </p>
+
+        <p>
+        The position may be classified according to the
+        applicable employment category. Eligibility for
+        additional compensation will be determined by
+        the relevant employment policies.
+        </p>
+
+        <p>
+        As an employee, you may be eligible to participate
+        in the company's employee benefit programmes,
+        as described in the applicable benefits documentation.
+        Any such benefits will be governed by the
+        organization's policies and conditions.
+        </p>
+
+        <p>
+        This sample employment arrangement is intended
+        to demonstrate the general terms of an employment
+        offer. Actual employment conditions, duration and
+        termination provisions must be confirmed by the
+        authorized employer.
+        </p>
+
+        <p>
+        The employee is expected to maintain confidentiality
+        regarding company information, business activities,
+        proprietary materials and other information obtained
+        during the course of employment.
+        </p>
+
+        <p>
+        Acceptance of an actual employment offer would
+        require the candidate to review and agree to the
+        applicable employment terms, policies and
+        organizational requirements.
+        </p>
+
+        <p>
+        Any training programme, including its duration
+        and attendance requirements, would be communicated
+        through the appropriate organizational channel.
+        </p>
+
+        <p>
+        This sample offer is intended for educational
+        demonstration only. It does not constitute an
+        employment offer or guarantee of employment.
+        </p>
+
+    </div>
+
+    <div class="closing">
+        Very truly yours,
+    </div>
+
+    <div class="employee">
+        Name: Kavya<br>
+        Employee ID: SAMPLE-001
+    </div>
+
+    <div class="accept">
+        <strong></strong>
+    </div>
+
+    <div class="sign">
+        <span>Signature: _____________</span>
+        <span>Date: _____________</span>
+    </div>
+
+    <div class="footer">
+        
+    </div>
+
+</div>
+
+<button onclick="window.print()">
+    Print Offer Letter
+</button>
+
+<script>
+document.getElementById("date").innerText =
+new Date().toLocaleDateString("en-IN");
+</script>
+
+</body>
+</html>
